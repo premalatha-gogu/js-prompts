@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 2 – Tony's Café Welcome</title>
+  <style>
+   body{
+    font-family:poppins,sans-serif;
+    color:white;
+    background:#1e1e2f;
+    align-items:center;
+    justify-content:center;
+    min-height:100vh;
+    text-align:center;
+    display:flex;
+    flex-direction:column;
+
+   } 
+   h1{
+    color:#ffcc70;
+    font-size:32px;
+    margin-bottom:15px;
+   }
+   p{
+    color:#ddd;
+    font-=size:18px;
+    width:80%;
+    max-width:450px;
+   }
+   .note{
+    margin-top:20px;
+    color:#aaa;
+    font-size:15px;
+   }
+  </style>
+</head>
+<body>
+<h1>☕Tony's Cafe Greeter</h1>
+<p>fix the javascript code to ask for the customers name and greet them with awarm welcome!</p>
+<p class="note">💡Tip:open the js editor, complete the missing lines,and click "Run"-you'll see the alerts pop up</p>
+  <script>
+    alert("welcome message here!");
+    let customername;
+    alert("greeting message here!");
+  </script>
+</body>
+</html>
